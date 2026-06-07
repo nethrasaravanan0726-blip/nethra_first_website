@@ -1,0 +1,457 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  padding: 40px 24px;
+  background: linear-gradient(135deg, #0f3460 0%, #1a5490 50%, #2a7bbb 100%);
+  color: #ffffff;
+  font-family: 'Outfit', 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+
+.form-card {
+  width: min(360px, 100%);
+  margin: 0 auto;
+  background: rgba(30, 40, 60, 0.95);
+  border: 2px solid rgba(33, 150, 243, 0.4);
+  border-radius: 24px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 48px 60px 48px 60px;
+}
+
+/* When in login mode, reduce left padding for a tighter inner layout */
+.form-card.login-mode {
+  padding-left: 20px;
+}
+
+
+
+.form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.toggle-button {
+  border: 2px solid #2196F3;
+  background: transparent;
+  color: #2196F3;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.toggle-button:hover {
+  background: #2196F3;
+  color: #0f3460;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.6);
+}
+
+.auth-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.brand-block {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.brand-logo {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: -1px;
+}
+
+.brand-subtitle {
+  font-size: 0.9rem;
+  color: #b0bec5;
+  margin-top: 8px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.form-label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+  font-weight: 500;
+  font-family: 'Outfit', sans-serif;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid #2196F3;
+  background: #ffffff;
+  color: #0f3460;
+  font-size: 1rem;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #1e90ff;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(33, 150, 243, 0.2);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2196F3 0%, #1976D2 100%);
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: 'Outfit', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.submit-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(33, 150, 243, 0.5);
+}
+
+.submit-button:active {
+  transform: translateY(-1px);
+}
+
+/* Reduce left inner padding of submit button in login mode for tighter alignment */
+.form-card.login-mode .submit-button {
+  width: 70%;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 12px 20px;
+  text-align: center;
+  display: block;
+  border-radius: 8px;
+}
+
+.form-message {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: rgba(33, 150, 243, 0.15);
+  color: #64B5F6;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-left: 4px solid #2196F3;
+  font-family: 'Outfit', sans-serif;
+}
+
+.dashboard-page {
+  width: min(920px, 100%);
+  margin: 0 auto;
+}
+
+.dashboard-card {
+  width: 100%;
+  background: rgba(20, 30, 50, 0.95);
+  border: 2px solid rgba(33, 150, 243, 0.35);
+  border-radius: 24px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+  padding: 40px 40px 32px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.dashboard-header p {
+  margin: 10px 0 0;
+  color: #cfd8dc;
+  max-width: 640px;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.dashboard-card {
+  width: 100%;
+  background: rgba(20, 30, 50, 0.95);
+  border: 2px solid rgba(33, 150, 243, 0.35);
+  border-radius: 24px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+  padding: 40px 40px 32px;
+  animation: fadeInUp 0.75s ease both;
+}
+
+.dashboard-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.dashboard-stat {
+  background: rgba(33, 150, 243, 0.12);
+  border: 1px solid rgba(33, 150, 243, 0.22);
+  border-radius: 18px;
+  padding: 22px;
+  min-height: 130px;
+  animation: fadeInUp 0.75s ease both;
+}
+
+.dashboard-stat span {
+  display: block;
+  color: #9fc8f7;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.dashboard-stat strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.dashboard-stat p {
+  margin: 0;
+  color: #d0d7de;
+  line-height: 1.6;
+}
+
+.dashboard-section {
+  margin-bottom: 28px;
+}
+
+.dashboard-section h2 {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+}
+
+.dashboard-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.action-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 22px;
+  min-height: 120px;
+  animation: fadeInUp 0.75s ease both;
+}
+
+.action-card h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.action-card p {
+  margin: 0;
+  color: #cfd8dc;
+  line-height: 1.6;
+}
+
+.dashboard-panel {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 22px;
+  animation: fadeInUp 0.75s ease both;
+}
+
+.dashboard-panel h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.dashboard-panel p {
+  margin: 0;
+  color: #d0d7de;
+  line-height: 1.7;
+}
+
+.dashboard-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.dashboard-tile {
+  background: rgba(33, 150, 243, 0.14);
+  border: 1px solid rgba(33, 150, 243, 0.25);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  animation: fadeInUp 0.75s ease both;
+}
+
+.dashboard-tile h3 {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+.dashboard-tile p {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Teddy creator card */
+/* Teddy creator removed - styles cleaned */
+
+@media (max-width: 920px) {
+  border: 2px solid #2196F3;
+  background: transparent;
+  color: #2196F3;
+  padding: 12px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.25s ease;
+}
+
+.logout-button:hover {
+  background: #2196F3;
+  color: #0f3460;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.dashboard-panel {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.dashboard-panel h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.dashboard-panel p {
+  margin: 0;
+  color: #d0d7de;
+  line-height: 1.7;
+}
+
+.dashboard-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.dashboard-tile {
+  background: rgba(33, 150, 243, 0.14);
+  border: 1px solid rgba(33, 150, 243, 0.25);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-tile h3 {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+.dashboard-tile p {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Teddy creator card */
+/* Teddy creator removed - styles cleaned */
+
+@media (max-width: 920px) {
+  .App {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  .form-card {
+    width: min(520px, 100%);
+  }
+}
+
+@media (max-width: 520px) {
+  .form-card {
+    padding: 32px 24px;
+  }
+
+  .toggle-button {
+    width: 100%;
+  }
+
+  .form-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-header h2 {
+    font-size: 1.3rem;
+  }
+}
